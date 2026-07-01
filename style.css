@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+header{
+    width:70%;
+    margin:auto;
+    padding:20px 0;
+    margin-left: 200px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+
+nav a{
+    text-decoration:none;
+    color:gray;
+    margin:0 10px;
+}
+
+.container{
+    width:80%;
+    margin:100px auto;
+    padding-left: 80px;
+    display:flex;
+    gap:50px;
+    align-items:center;
+}
+
+.left{
+    width:50%;
+}
+
+.main-img{
+    width:70%;
+    border-radius:10px;
+}
+
+.header-img{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+.order{
+    display: flex;
+    width: 5%;
+}
+
+.logo{
+    width: 10%;
+    margin-right: 0px;
+}
+.gallery{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.gallery img{
+    width:85px;
+    height:80px;
+    border-radius:8px;
+    cursor:pointer;
+    
+}
+
+.mini-photo{
+    border: 1px solid chocolate;
+    
+}
+
+.right{
+    width:50%;
+}
+
+.right h4{
+    color:gray;
+    letter-spacing:2px;
+}
+
+.right h1{
+    font-size:45px;
+    margin:20px 0;
+}
+
+.right p{
+    color:gray;
+    line-height:28px;
+}
+
+.price h2{
+    margin-top:20px;
+    font-size:35px;
+    margin-bottom: 15px;
+}
+
+.price span{
+    background:black;
+    color:white;
+    font-size:18px;
+    padding:3px 8px;
+    border-radius:5px;
+}
+
+.price del{
+    color:gray;
+}
+
+.button{
+    display: flex;
+    gap: 10px;
+}
+
+.buttons{
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    border: 1px solid rgb(171, 168, 168);
+    border-radius: 5px;
+}
+
+.buttons button{
+    width:60px;
+    height:40px;
+    font-size:25px;
+    border:none;
+    background:#eee;
+    cursor:pointer;
+    color: orange;
+}
+
+.cart{
+    margin-top:25px;
+    width:250px;
+    height:50px;
+    background:orange;
+    color:black;
+    font-weight: 600;
+    border:none;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
